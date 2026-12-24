@@ -26,7 +26,7 @@ Reunir en un solo modelo de datos las cifras de migración y de mercado laboral,
 
 1. Descarga el archivo `.pbix` de la carpeta `powerbi/`.
 2. Ábrelo con Power BI Desktop.
-3. Si Power BI pide la ruta de los datos, apunta al Excel de la carpeta `datos/`.
+3. Si Power BI pide la ruta de los datos, selecciona el Excel de la carpeta `datos/`.
 
 ## Límites del análisis
 
