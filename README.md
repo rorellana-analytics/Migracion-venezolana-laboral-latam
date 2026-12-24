@@ -80,10 +80,10 @@ Haz clic en cada página para ver la captura. Para explorar el modelo completo, 
 **Uso:** descarga el `.pbix` y ábrelo con Power BI Desktop. Los datos originales no están en este repositorio: para consultarlos, usa los enlaces de «Origen de los datos». El Excel de la carpeta `datos/` documenta el modelo, el diccionario y el linaje de cada tabla.
 
 ## 📂 Estructura
-├── powerbi/ # Informe de Power BI (.pbix)
-├── datos/ # Modelo de datos en Excel (diccionario, pruebas, linaje)
-├── docs/ # Informe ejecutivo, Matriz de cobertura analítica y estructura del modelo (Word)
-├── imagenes/ # Capturas del informe
+├── datos/ # Informe de Power BI (.pbix)
+├── docs/ # Modelo de datos en Excel (diccionario, pruebas, linaje)
+├── imagenes/ # Informe ejecutivo, Matriz de cobertura analítica y estructura del modelo (Word)
+├── powerbi/ # Capturas del informe
 ├── .gitignore # Archivos que Git ignora
 ├── LICENSE # MIT (aplica al código y a la documentación, no a los datos)
 └── README.md # Documentación
