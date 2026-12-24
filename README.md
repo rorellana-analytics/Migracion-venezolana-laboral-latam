@@ -20,11 +20,11 @@ Proyecto de análisis de datos y visualización en Power BI: integración de fue
 
 **Enfoque:** análisis descriptivo y comparativo. No se atribuye causalidad sin un diseño de identificación adecuado.
 
-**Origen de los datos:** Fuentes públicas de organismos internacionales, descargadas y documentadas en el modelo (URL, fecha de descarga, código de indicador y notas metodológicas):
-- **ILOSTAT (OIT):** Base de migración laboral internacional (ILMS), descargada el 5 de diciembre de 2026. Clasifica por lugar de nacimiento, no por nacionalidad.
-- **UN DESA:** Stock de migrantes internacionales por país de origen y destino, 1990–2024.
-- **R4V:** Población refugiada y migrante venezolana, con cortes entre 2023 y 2026.
-- **BID, OCDE y PNUD (2023):** Situación migratoria, marcos normativos y programas de regularización.
+**Origen de los datos:** fuentes públicas de organismos internacionales. Para consultar los datos originales, usa estos enlaces:
+- **ILOSTAT (OIT):** [base de estadísticas de migración laboral internacional (ILMS)](https://ilostat.ilo.org/databases/ilms/), descargada el 5 de diciembre de 2026. Clasifica por lugar de nacimiento, no por nacionalidad.
+- **UN DESA:** [International Migrant Stock 2024](https://www.un.org/development/desa/pd/content/international-migrant-stock), stock de migrantes por país de origen y destino, 1990–2024.
+- **R4V:** [Plataforma Regional de Coordinación Interagencial](https://www.r4v.info/es/refugiadosymigrantes), población refugiada y migrante venezolana, con cortes entre 2023 y 2026.
+- **BID, OCDE y PNUD (2023):** [¿En qué situación están los migrantes en América Latina y el Caribe?](https://www.undp.org/sites/g/files/zskgke326/files/2023-07/how_do_migrants_fare_in_lac_spa_v07.pdf), sobre situación migratoria, marcos normativos y programas de regularización.
 
 **Datos:** 7 países de destino (Argentina, Brasil, Chile, Colombia, Ecuador, México y Perú) y Venezuela como país de origen. Foco: Argentina, Chile, Colombia y Ecuador. Contexto: Brasil, México y Perú.
 
@@ -77,7 +77,7 @@ Haz clic en cada página para ver la captura. Para explorar el modelo completo, 
 - **Sin seguimiento individual.** No se puede reconstruir la trayectoria migratoria y laboral de las mismas personas.
 - **Preguntas sin respuesta.** Informalidad, ingresos, estabilidad laboral, diferencias por sexo en venezolanos y efecto causal de la regularización no pueden responderse con estos datos.
 
-**Uso:** descarga el `.pbix` y ábrelo con Power BI Desktop. Si pide actualizar rutas, apunta a los archivos de origen. El Excel de `datos/` documenta el modelo, el diccionario y el linaje de cada tabla.
+**Uso:** descarga el `.pbix` y ábrelo con Power BI Desktop. Los datos originales no están en este repositorio: para consultarlos, usa los enlaces de «Origen de los datos». El Excel de la carpeta `datos/` documenta el modelo, el diccionario y el linaje de cada tabla.
 
 ## 📂 Estructura
 ├── powerbi/ # Informe de Power BI (.pbix)
